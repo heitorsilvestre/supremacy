@@ -1,0 +1,27 @@
+
+# Configurações do Monitor de Supremacy 1914
+
+# Intervalo de verificação em segundos (padrão 5 minutos = 300s)
+check_interval: 300
+
+# Configurações de Notificação
+notifications:
+  telegram:
+    enabled: false
+    token: "SEU_TELEGRAM_BOT_TOKEN"
+    chat_id: "SEU_CHAT_ID"
+  
+  email:
+    enabled: false
+    smtp_server: "smtp.gmail.com"
+    smtp_port: 587
+    sender_email: "seu_email@gmail.com"
+    sender_password: "sua_senha_app"
+    receiver_email: "destino@email.com"
+
+# Limiares e Configurações de Alerta
+alerts:
+  min_morale_drop: 5          # Queda mínima de moral para alertar
+  border_proximity_km: 50     # Distância para considerar aproximação de fronteira
+  naval_threat_range: 100     # Distância para ameaça marítima
+  money_drop_threshold: 5000  # Queda mínima de dinheiro para alertar
